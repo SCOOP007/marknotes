@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MarkNotes · 本地 Markdown 笔记</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <header class="sidebar-header">
+          <h1>MarkNotes</h1>
+          <button id="new-note" type="button" class="primary">＋ 新建</button>
+        </header>
+        <input id="search" type="search" placeholder="搜索标题 / 内容 / 标签" />
+        <div id="tags" class="tags"></div>
+        <ul id="note-list" class="note-list"></ul>
+        <footer class="sidebar-footer">数据保存在本地浏览器</footer>
+      </aside>
+      <main class="editor">
+        <input id="note-title" class="title-input" placeholder="笔记标题" />
+        <input id="note-tags" class="tags-input" placeholder="标签，逗号分隔，如：工作, 灵感" />
+        <div class="panes">
+          <textarea
+            id="note-content"
+            class="content-input"
+            placeholder="在此用 Markdown 写作…"
+            spellcheck="false"
+          ></textarea>
+          <div id="preview" class="preview markdown-body"></div>
+        </div>
+        <div class="toolbar">
+          <span id="status" class="status">就绪</span>
+          <button id="delete-note" type="button" class="danger">删除</button>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
